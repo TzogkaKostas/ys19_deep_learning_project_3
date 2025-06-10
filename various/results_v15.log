@@ -1,0 +1,1034 @@
+
+<pre>
+run_experiment(df_train, df_val, df_test, 4, (optim.AdamW, {'lr':2e-5, 'eps':1e-8}), scheduler=True)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 4 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:22.
+  Batch   800  of  4,638.    Elapsed: 0:04:42.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:03.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:44.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:04.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:25.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:46.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:07.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:28.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:49.
+
+  Average training loss: 0.3761
+  Training epoch took: 0:27:13
+
+Running Validation...
+  Accuracy: 0.852088948787061983836111
+  Validation Loss: 0.3391
+  Validation took: 0:02:40
+
+======== Epoch 2 / 4 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:20.
+  Batch   800  of  4,638.    Elapsed: 0:04:41.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:43.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:04.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:25.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:46.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:07.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:28.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:49.
+
+  Average training loss: 0.2715
+  Training epoch took: 0:27:13
+
+Running Validation...
+  Accuracy: 0.854326145552560700657807
+  Validation Loss: 0.3452
+  Validation took: 0:02:40
+
+======== Epoch 3 / 4 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:21.
+  Batch   800  of  4,638.    Elapsed: 0:04:42.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:03.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:44.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:05.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:26.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:47.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:08.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:29.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:49.
+
+  Average training loss: 0.1838
+  Training epoch took: 0:27:13
+
+Running Validation...
+  Accuracy: 0.850434636118598374920907
+  Validation Loss: 0.4178
+  Validation took: 0:02:40
+
+======== Epoch 4 / 4 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:20.
+  Batch   800  of  4,638.    Elapsed: 0:04:41.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:44.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:04.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:25.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:46.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:06.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:27.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:47.
+
+  Average training loss: 0.1252
+  Training epoch took: 0:27:11
+
+Running Validation...
+  Accuracy: 0.84821765498652290649062
+  Validation Loss: 0.5374
+  Validation took: 0:02:40
+
+Training complete!
+Total training took 1:59:31 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3761       0.3391         0.8521       0:27:13         0:02:40
+2             0.2715       0.3452         0.8543       0:27:13         0:02:40
+3             0.1838       0.4178         0.8504       0:27:13         0:02:40
+4             0.1252       0.5374         0.8482       0:27:11         0:02:40
+<pre>
+
+
+
+<pre>
+run_experiment(df_train, df_val, df_test, 2, (optim.AdamW, {'lr':3e-5, 'eps':1e-8}), scheduler=True)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:22.
+  Batch   800  of  4,638.    Elapsed: 0:04:42.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:03.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:24.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:45.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:06.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:26.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:47.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:08.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:29.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:50.
+
+  Average training loss: 0.3747
+  Training epoch took: 0:27:14
+
+Running Validation...
+  Accuracy: 0.851974393530997242685032
+  Validation Loss: 0.3378
+  Validation took: 0:02:41
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:20.
+  Batch   800  of  4,638.    Elapsed: 0:04:41.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:44.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:04.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:25.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:46.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:06.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:27.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:47.
+
+  Average training loss: 0.2511
+  Training epoch took: 0:27:10
+
+Running Validation...
+  Accuracy: 0.854585579514824833502473
+  Validation Loss: 0.3634
+  Validation took: 0:02:40
+
+Training complete!
+Total training took 0:59:45 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3747       0.3378         0.8520       0:27:14         0:02:41
+2             0.2511       0.3634         0.8546       0:27:10         0:02:40
+<pre>
+
+
+
+<pre>
+run_experiment(df_train, df_val, df_test, 2, (optim.AdamW, {'lr':1e-5, 'eps':1e-8}), scheduler=True)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:21.
+  Batch   800  of  4,638.    Elapsed: 0:04:42.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:44.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:04.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:25.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:45.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:06.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:26.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:47.
+
+  Average training loss: 0.3834
+  Training epoch took: 0:27:10
+
+Running Validation...
+  Accuracy: 0.848810646900269527570515
+  Validation Loss: 0.3461
+  Validation took: 0:02:40
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:20.
+  Batch   800  of  4,638.    Elapsed: 0:04:41.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:22.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:43.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:03.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:23.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:44.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:04.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:25.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:46.
+
+  Average training loss: 0.3042
+  Training epoch took: 0:27:09
+
+Running Validation...
+  Accuracy: 0.852274258760107872312517
+  Validation Loss: 0.3493
+  Validation took: 0:02:40
+
+Training complete!
+Total training took 0:59:40 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3834       0.3461         0.8488       0:27:10         0:02:40
+2             0.3042       0.3493         0.8523       0:27:09         0:02:40
+<pre>
+
+
+
+<pre>
+run_experiment(df_train, df_val, df_test, 2, (optim.SGD, {'lr':3e-5}), scheduler=True)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:10.
+  Batch   800  of  4,638.    Elapsed: 0:04:19.
+  Batch 1,200  of  4,638.    Elapsed: 0:06:27.
+  Batch 1,600  of  4,638.    Elapsed: 0:08:36.
+  Batch 2,000  of  4,638.    Elapsed: 0:10:45.
+  Batch 2,400  of  4,638.    Elapsed: 0:12:54.
+  Batch 2,800  of  4,638.    Elapsed: 0:15:03.
+  Batch 3,200  of  4,638.    Elapsed: 0:17:12.
+  Batch 3,600  of  4,638.    Elapsed: 0:19:20.
+  Batch 4,000  of  4,638.    Elapsed: 0:21:29.
+  Batch 4,400  of  4,638.    Elapsed: 0:23:38.
+
+  Average training loss: 0.6928
+  Training epoch took: 0:24:55
+
+Running Validation...
+  Accuracy: 0.572681940700808689292955
+  Validation Loss: 0.6876
+  Validation took: 0:02:40
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:09.
+  Batch   800  of  4,638.    Elapsed: 0:04:17.
+  Batch 1,200  of  4,638.    Elapsed: 0:06:26.
+  Batch 1,600  of  4,638.    Elapsed: 0:08:34.
+  Batch 2,000  of  4,638.    Elapsed: 0:10:43.
+  Batch 2,400  of  4,638.    Elapsed: 0:12:52.
+  Batch 2,800  of  4,638.    Elapsed: 0:15:00.
+  Batch 3,200  of  4,638.    Elapsed: 0:17:09.
+  Batch 3,600  of  4,638.    Elapsed: 0:19:17.
+  Batch 4,000  of  4,638.    Elapsed: 0:21:26.
+  Batch 4,400  of  4,638.    Elapsed: 0:23:35.
+
+  Average training loss: 0.6903
+  Training epoch took: 0:24:52
+
+Running Validation...
+  Accuracy: 0.585966981132075459548503
+  Validation Loss: 0.6863
+  Validation took: 0:02:40
+
+Training complete!
+Total training took 0:55:08 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.6928       0.6876         0.5727       0:24:55         0:02:40
+2             0.6903       0.6863         0.5860       0:24:52         0:02:40
+<pre>
+
+
+<pre>
+try_preprocessing_methods(df_train, df_val, df_test, [1,2,3,4,5,6,7,8,9])
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+preprocessing using method(s)  [1, 2, 3, 4, 5, 6, 7, 8, 9]
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:20.
+  Batch   800  of  4,638.    Elapsed: 0:04:38.
+  Batch 1,200  of  4,638.    Elapsed: 0:06:57.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:16.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:34.
+  Batch 2,400  of  4,638.    Elapsed: 0:13:53.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:11.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:30.
+  Batch 3,600  of  4,638.    Elapsed: 0:20:49.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:07.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:26.
+
+  Average training loss: 0.4888
+  Training epoch took: 0:26:49
+
+Running Validation...
+  Accuracy: 0.784097035040431156183161
+  Validation Loss: 0.4599
+  Validation took: 0:02:40
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:19.
+  Batch   800  of  4,638.    Elapsed: 0:04:37.
+  Batch 1,200  of  4,638.    Elapsed: 0:06:56.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:15.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:34.
+  Batch 2,400  of  4,638.    Elapsed: 0:13:52.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:11.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:30.
+  Batch 3,600  of  4,638.    Elapsed: 0:20:49.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:07.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:26.
+
+  Average training loss: 0.4090
+  Training epoch took: 0:26:48
+
+Running Validation...
+  Accuracy: 0.786219676549865131853778
+  Validation Loss: 0.4621
+  Validation took: 0:02:40
+
+Training complete!
+Total training took 0:58:57 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.4888       0.4599         0.7841       0:26:49         0:02:40
+2             0.4090       0.4621         0.7862       0:26:48         0:02:40
+<pre>
+
+
+<pre>
+try_preprocessing_methods(df_train, df_val, df_test, [4,6])
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+preprocessing using method(s)  [4, 6]
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:21.
+  Batch   800  of  4,638.    Elapsed: 0:04:42.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:03.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:24.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:45.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:05.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:26.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:46.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:07.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:28.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:49.
+
+  Average training loss: 0.3744
+  Training epoch took: 0:27:13
+
+Running Validation...
+  Accuracy: 0.851903638814016095359705
+  Validation Loss: 0.3375
+  Validation took: 0:02:40
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:20.
+  Batch   800  of  4,638.    Elapsed: 0:04:41.
+  Batch 1,200  of  4,638.    Elapsed: 0:07:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:43.
+  Batch 2,400  of  4,638.    Elapsed: 0:14:05.
+  Batch 2,800  of  4,638.    Elapsed: 0:16:26.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:46.
+  Batch 3,600  of  4,638.    Elapsed: 0:21:07.
+  Batch 4,000  of  4,638.    Elapsed: 0:23:28.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:48.
+
+  Average training loss: 0.2698
+  Training epoch took: 0:27:12
+
+Running Validation...
+  Accuracy: 0.856495956873315367197108
+  Validation Loss: 0.3530
+  Validation took: 0:02:40
+
+Training complete!
+Total training took 0:59:45 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3744       0.3375         0.8519       0:27:13         0:02:40
+2             0.2698       0.3530         0.8565       0:27:12         0:02:40
+<pre>
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=128)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  128
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+model.safetensors: 100%
+ 440M/440M [00:01<00:00, 378MB/s]
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:04:29.
+  Batch   800  of  4,638.    Elapsed: 0:09:07.
+  Batch 1,200  of  4,638.    Elapsed: 0:13:45.
+  Batch 1,600  of  4,638.    Elapsed: 0:18:24.
+  Batch 2,000  of  4,638.    Elapsed: 0:23:01.
+  Batch 2,400  of  4,638.    Elapsed: 0:27:40.
+  Batch 2,800  of  4,638.    Elapsed: 0:32:17.
+  Batch 3,200  of  4,638.    Elapsed: 0:36:55.
+  Batch 3,600  of  4,638.    Elapsed: 0:41:33.
+  Batch 4,000  of  4,638.    Elapsed: 0:46:12.
+  Batch 4,400  of  4,638.    Elapsed: 0:50:50.
+
+  Average training loss: 0.3758
+  Training epoch took: 0:53:35
+
+Running Validation...
+  Accuracy: 0.853032345013477022455106
+  Validation Loss: 0.3397
+  Validation took: 0:05:20
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:04:38.
+  Batch   800  of  4,638.    Elapsed: 0:09:16.
+  Batch 1,200  of  4,638.    Elapsed: 0:13:54.
+  Batch 1,600  of  4,638.    Elapsed: 0:18:32.
+  Batch 2,000  of  4,638.    Elapsed: 0:23:11.
+  Batch 2,400  of  4,638.    Elapsed: 0:27:49.
+  Batch 2,800  of  4,638.    Elapsed: 0:32:27.
+  Batch 3,200  of  4,638.    Elapsed: 0:37:05.
+  Batch 3,600  of  4,638.    Elapsed: 0:41:43.
+  Batch 4,000  of  4,638.    Elapsed: 0:46:22.
+  Batch 4,400  of  4,638.    Elapsed: 0:51:00.
+
+  Average training loss: 0.2530
+  Training epoch took: 0:53:45
+
+Running Validation...
+  Accuracy: 0.856593665768194068022012
+  Validation Loss: 0.3613
+  Validation took: 0:05:20
+
+Training complete!
+Total training took 1:58:01 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3758       0.3397         0.8530       0:53:35         0:05:20
+2             0.2530       0.3613         0.8566       0:53:45         0:05:20
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':4e-5}), scheduler=True, max_len=64, batch_size=128)
+
+runcation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:08:35.
+  Batch   800  of  1,160.    Elapsed: 0:17:21.
+
+  Average training loss: 0.3747
+  Training epoch took: 0:25:14
+
+Running Validation...
+  Accuracy: 0.85378119621342518641427
+  Validation Loss: 0.3376
+  Validation took: 0:02:41
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:08:45.
+  Batch   800  of  1,160.    Elapsed: 0:17:31.
+
+  Average training loss: 0.2666
+  Training epoch took: 0:25:24
+
+Running Validation...
+  Accuracy: 0.856359590146299587409828
+  Validation Loss: 0.3459
+  Validation took: 0:02:41
+
+Training complete!
+Total training took 0:55:59 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3747       0.3376         0.8538       0:25:14         0:02:41
+2             0.2666       0.3459         0.8564       0:25:24         0:02:41
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':4e-5}), scheduler=True, max_len=96, batch_size=192)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+105.5s	390	Max sentence length:  96
+105.5s	391	/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+105.5s	392	  warnings.warn(
+203.4s	393	Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+203.4s	394	You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+203.6s	395	There are 2 GPU(s) available.
+203.6s	396	We will use the GPU: Tesla T4
+203.9s	397	
+203.9s	398	======== Epoch 1 / 2 ========
+203.9s	399	Training...
+1480.5s	400	  Batch   400  of    773.    Elapsed: 0:21:17.
+2690.2s	401	
+2690.2s	402	  Average training loss: 0.3763
+2690.2s	403	  Training epoch took: 0:41:26
+2690.2s	404	
+2690.2s	405	Running Validation...
+2953.5s	406	  Accuracy: 0.85322216904513292767831
+2953.5s	407	  Validation Loss: 0.3383
+2953.5s	408	  Validation took: 0:04:23
+2953.5s	409	
+2953.5s	410	======== Epoch 2 / 2 ========
+2953.5s	411	Training...
+<pre>
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=64, batch_size=128)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+model.safetensors: 100%
+ 440M/440M [00:01<00:00, 361MB/s]
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:07:55.
+  Batch   800  of  1,160.    Elapsed: 0:16:00.
+
+  Average training loss: 0.3759
+  Training epoch took: 0:23:16
+
+Running Validation...
+  Accuracy: 0.853192905550774649547918
+  Validation Loss: 0.3392
+  Validation took: 0:02:25
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:08:05.
+  Batch   800  of  1,160.    Elapsed: 0:16:10.
+
+  Average training loss: 0.2798
+  Training epoch took: 0:23:26
+
+Running Validation...
+  Accuracy: 0.856641969664371782933188
+  Validation Loss: 0.3432
+  Validation took: 0:02:25
+
+Training complete!
+Total training took 0:51:33 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3759       0.3392         0.8532       0:23:16         0:02:25
+2             0.2798       0.3432         0.8566       0:23:26         0:02:25
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=96, batch_size=128)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  96
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:12:13.
+  Batch   800  of  1,160.    Elapsed: 0:24:29.
+
+  Average training loss: 0.3770
+  Training epoch took: 0:35:30
+
+Running Validation...
+  Accuracy: 0.852873547762478367850747
+  Validation Loss: 0.3392
+  Validation took: 0:03:37
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:12:14.
+  Batch   800  of  1,160.    Elapsed: 0:24:29.
+
+  Average training loss: 0.2816
+  Training epoch took: 0:35:29
+
+Running Validation...
+  Accuracy: 0.856050317340791622200413
+  Validation Loss: 0.3443
+  Validation took: 0:03:37
+
+Training complete!
+Total training took 1:18:14 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3770       0.3392         0.8529       0:35:30         0:03:37
+2             0.2816       0.3443         0.8561       0:35:29         0:03:37
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=128, batch_size=128)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  128
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:16:13.
+  Batch   800  of  1,160.    Elapsed: 0:32:26.
+
+  Average training loss: 0.3765
+  Training epoch took: 0:47:00
+
+Running Validation...
+  Accuracy: 0.852144067340791622200413
+  Validation Loss: 0.3391
+  Validation took: 0:04:56
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  1,160.    Elapsed: 0:16:12.
+  Batch   800  of  1,160.    Elapsed: 0:32:25.
+
+  Average training loss: 0.2800
+  Training epoch took: 0:47:01
+
+Running Validation...
+  Accuracy: 0.855687257960413116819609
+  Validation Loss: 0.3443
+  Validation took: 0:04:56
+
+Training complete!
+Total training took 1:43:53 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3765       0.3391         0.8521       0:47:00         0:04:56
+2             0.2800       0.3443         0.8557       0:47:01         0:04:56
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=64, batch_size=192)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of    773.    Elapsed: 0:11:49.
+
+  Average training loss: 0.3802
+  Training epoch took: 0:22:52
+
+Running Validation...
+  Accuracy: 0.85076575008701704749825
+  Validation Loss: 0.3464
+  Validation took: 0:02:23
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of    773.    Elapsed: 0:11:50.
+
+  Average training loss: 0.2919
+  Training epoch took: 0:22:53
+
+Running Validation...
+  Accuracy: 0.854618067641257805888699
+  Validation Loss: 0.3442
+  Validation took: 0:02:23
+
+Training complete!
+Total training took 0:50:30 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3802       0.3464         0.8508       0:22:52         0:02:23
+2             0.2919       0.3442         0.8546       0:22:53         0:02:23
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':4e-5}), scheduler=True, max_len=64, batch_size=192)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of    773.    Elapsed: 0:11:49.
+
+  Average training loss: 0.3764
+  Training epoch took: 0:22:53
+
+Running Validation...
+  Accuracy: 0.852605798236454104355175
+  Validation Loss: 0.3396
+  Validation took: 0:02:23
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of    773.    Elapsed: 0:11:50.
+
+  Average training loss: 0.2768
+  Training epoch took: 0:22:53
+
+Running Validation...
+  Accuracy: 0.855519056735120297929598
+  Validation Loss: 0.3452
+  Validation took: 0:02:23
+
+Training complete!
+Total training took 0:50:33 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3764       0.3396         0.8526       0:22:53         0:02:23
+2             0.2768       0.3452         0.8555       0:22:53         0:02:23
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=160, batch_size=32)
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  160
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:05:20.
+  Batch   800  of  4,638.    Elapsed: 0:10:42.
+  Batch 1,200  of  4,638.    Elapsed: 0:16:03.
+  Batch 1,600  of  4,638.    Elapsed: 0:21:23.
+  Batch 2,000  of  4,638.    Elapsed: 0:26:44.
+  Batch 2,400  of  4,638.    Elapsed: 0:32:05.
+  Batch 2,800  of  4,638.    Elapsed: 0:37:26.
+  Batch 3,200  of  4,638.    Elapsed: 0:42:47.
+  Batch 3,600  of  4,638.    Elapsed: 0:48:07.
+  Batch 4,000  of  4,638.    Elapsed: 0:53:29.
+  Batch 4,400  of  4,638.    Elapsed: 0:58:50.
+
+  Average training loss: 0.3745
+  Training epoch took: 1:02:01
+
+Running Validation...
+  Accuracy: 0.853642183288409683861175
+  Validation Loss: 0.3380
+  Validation took: 0:05:51
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:05:20.
+  Batch   800  of  4,638.    Elapsed: 0:10:41.
+  Batch 1,200  of  4,638.    Elapsed: 0:16:02.
+  Batch 1,600  of  4,638.    Elapsed: 0:21:22.
+  Batch 2,000  of  4,638.    Elapsed: 0:26:43.
+  Batch 2,400  of  4,638.    Elapsed: 0:32:03.
+  Batch 2,800  of  4,638.    Elapsed: 0:37:24.
+  Batch 3,200  of  4,638.    Elapsed: 0:42:44.
+  Batch 3,600  of  4,638.    Elapsed: 0:48:05.
+  Batch 4,000  of  4,638.    Elapsed: 0:53:25.
+  Batch 4,400  of  4,638.    Elapsed: 0:58:46.
+
+  Average training loss: 0.2526
+  Training epoch took: 1:01:56
+
+Running Validation...
+  Accuracy: 0.855832210242587709814188
+  Validation Loss: 0.3583
+  Validation took: 0:05:49
+
+Training complete!
+Total training took 2:15:37 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3745       0.3380         0.8536       1:02:01         0:05:51
+2             0.2526       0.3583         0.8558       1:01:56         0:05:49
+<pre>
+
+<pre>
+ run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=64, batch_size=32)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  64
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:14.
+  Batch   800  of  4,638.    Elapsed: 0:04:30.
+  Batch 1,200  of  4,638.    Elapsed: 0:06:46.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:03.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:19.
+  Batch 2,400  of  4,638.    Elapsed: 0:13:35.
+  Batch 2,800  of  4,638.    Elapsed: 0:15:52.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:08.
+  Batch 3,600  of  4,638.    Elapsed: 0:20:24.
+  Batch 4,000  of  4,638.    Elapsed: 0:22:41.
+  Batch 4,400  of  4,638.    Elapsed: 0:24:57.
+
+  Average training loss: 0.3757
+  Training epoch took: 0:26:19
+
+Running Validation...
+  Accuracy: 0.852961590296495986152081
+  Validation Loss: 0.3390
+  Validation took: 0:02:31
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:02:16.
+  Batch   800  of  4,638.    Elapsed: 0:04:32.
+  Batch 1,200  of  4,638.    Elapsed: 0:06:49.
+  Batch 1,600  of  4,638.    Elapsed: 0:09:05.
+  Batch 2,000  of  4,638.    Elapsed: 0:11:22.
+  Batch 2,400  of  4,638.    Elapsed: 0:13:38.
+  Batch 2,800  of  4,638.    Elapsed: 0:15:54.
+  Batch 3,200  of  4,638.    Elapsed: 0:18:11.
+  Batch 3,600  of  4,638.    Elapsed: 0:20:27.
+  Batch 4,000  of  4,638.    Elapsed: 0:22:44.
+  Batch 4,400  of  4,638.    Elapsed: 0:25:00.
+
+  Average training loss: 0.2546
+  Training epoch took: 0:26:21
+
+Running Validation...
+  Accuracy: 0.856920485175202140126771
+  Validation Loss: 0.3605
+  Validation took: 0:02:31
+
+Training complete!
+Total training took 0:57:42 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3757       0.3390         0.8530       0:26:19         0:02:31
+2             0.2546       0.3605         0.8569       0:26:21         0:02:31
+<pre>
+
+
+
+
+<pre>
+run_experiment(df_train_cleaned, df_val_cleaned, df_test_cleaned, 2, (optim.AdamW, {'lr':3e-5}), scheduler=True, max_len=128, batch_size=32)
+
+Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+Max sentence length:  128
+/usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+  warnings.warn(
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:04:15.
+  Batch   800  of  4,638.    Elapsed: 0:08:43.
+  Batch 1,200  of  4,638.    Elapsed: 0:13:09.
+  Batch 1,600  of  4,638.    Elapsed: 0:17:36.
+  Batch 2,000  of  4,638.    Elapsed: 0:22:03.
+  Batch 2,400  of  4,638.    Elapsed: 0:26:30.
+  Batch 2,800  of  4,638.    Elapsed: 0:30:57.
+  Batch 3,200  of  4,638.    Elapsed: 0:35:24.
+  Batch 3,600  of  4,638.    Elapsed: 0:39:52.
+  Batch 4,000  of  4,638.    Elapsed: 0:44:19.
+  Batch 4,400  of  4,638.    Elapsed: 0:48:46.
+
+  Average training loss: 0.3758
+  Training epoch took: 0:51:25
+
+Running Validation...
+  Accuracy: 0.852702156334231742285112
+  Validation Loss: 0.3383
+  Validation took: 0:05:08
+
+======== Epoch 2 / 2 ========
+Training...
+  Batch   400  of  4,638.    Elapsed: 0:04:26.
+  Batch   800  of  4,638.    Elapsed: 0:08:54.
+  Batch 1,200  of  4,638.    Elapsed: 0:13:21.
+  Batch 1,600  of  4,638.    Elapsed: 0:17:48.
+  Batch 2,000  of  4,638.    Elapsed: 0:22:15.
+  Batch 2,400  of  4,638.    Elapsed: 0:26:42.
+  Batch 2,800  of  4,638.    Elapsed: 0:31:09.
+  Batch 3,200  of  4,638.    Elapsed: 0:35:36.
+  Batch 3,600  of  4,638.    Elapsed: 0:40:03.
+  Batch 4,000  of  4,638.    Elapsed: 0:44:30.
+  Batch 4,400  of  4,638.    Elapsed: 0:48:57.
+
+  Average training loss: 0.2537
+  Training epoch took: 0:51:36
+
+Running Validation...
+  Accuracy: 0.856334231805929935177346
+  Validation Loss: 0.3608
+  Validation took: 0:05:10
+
+Training complete!
+Total training took 1:53:19 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1             0.3758       0.3383         0.8527       0:51:25         0:05:08
+2             0.2537       0.3608         0.8563       0:51:36         0:05:10
+<pre>
+
+
+
+<pre>
+<pre>
+
+
+
+
+<pre>
+<pre>
+
+
+
+
+<pre>
+<pre>

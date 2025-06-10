@@ -1,0 +1,191 @@
+run_BERT(2, data, model, (optim.AdamW, {'lr':1e-5, 'eps':1e-8}), scheduler=True)
+
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+
+  Average training loss: 0.3822
+  Training epoch took: 0:29:11
+
+Running Validation...
+  Accuracy: 0.849353099730458249716492
+  Validation Loss: 0.3454
+  Validation took: 0:02:58
+
+======== Epoch 2 / 2 ========
+Training...
+
+  Average training loss: 0.3031
+  Training epoch took: 0:29:23
+
+Running Validation...
+  Accuracy: 0.853032345013477022455106
+  Validation Loss: 0.3490
+  Validation took: 0:02:58
+
+Training complete!
+Total training took 1:04:30 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1               0.38         0.35           0.85       0:29:11         0:02:58
+2               0.30         0.35           0.85       0:29:23         0:02:58
+
+
+
+
+##################################################################################################
+
+run_BERT(4, data, model, (optim.AdamW, {'lr':2e-5, 'eps':1e-8}), scheduler=True)
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 4 ========
+Training...
+
+  Average training loss: 0.3789
+  Training epoch took: 2:06:10
+
+Running Validation...
+  Accuracy: 0.851688005390835556340789
+  Validation Loss: 0.3383
+  Validation took: 0:13:10
+
+======== Epoch 2 / 4 ========
+Training...
+
+  Average training loss: 0.2736
+  Training epoch took: 2:06:27
+
+Running Validation...
+  Accuracy: 0.853881401617250679336735
+  Validation Loss: 0.3465
+  Validation took: 0:13:09
+
+======== Epoch 3 / 4 ========
+Training...
+
+  Average training loss: 0.1872
+  Training epoch took: 2:06:31
+
+Running Validation...
+  Accuracy: 0.851822776280323545883277
+  Validation Loss: 0.4253
+  Validation took: 0:13:12
+
+======== Epoch 4 / 4 ========
+Training...
+
+  Average training loss: 0.1258
+  Training epoch took: 2:06:31
+
+Running Validation...
+  Accuracy: 0.85085916442048514785057
+  Validation Loss: 0.5353
+  Validation took: 0:13:12
+
+Training complete!
+Total training took 9:18:22 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1               0.38         0.34           0.85       2:06:10         0:13:10
+2               0.27         0.35           0.85       2:06:27         0:13:09
+3               0.19         0.43           0.85       2:06:31         0:13:12
+4               0.13         0.54           0.85       2:06:31         0:13:12
+
+
+###################
+
+run_BERT(4, data, model, (optim.AdamW, {'lr':2e-5, 'eps':1e-8}), scheduler=True)
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 4 ========
+Training...
+
+  Average training loss: 0.3772
+  Training epoch took: 0:28:49
+
+Running Validation...
+  Accuracy: 0.851189353099730428020564
+  Validation Loss: 0.3390
+  Validation took: 0:02:57
+
+======== Epoch 2 / 4 ========
+Training...
+
+  Average training loss: 0.2735
+  Training epoch took: 0:28:58
+
+Running Validation...
+  Accuracy: 0.854754043126684570630403
+  Validation Loss: 0.3478
+  Validation took: 0:02:57
+
+======== Epoch 3 / 4 ========
+Training...
+
+  Average training loss: 0.1853
+  Training epoch took: 0:28:59
+
+Running Validation...
+  Accuracy: 0.852132749326145577661862
+  Validation Loss: 0.4128
+  Validation took: 0:02:56
+
+======== Epoch 4 / 4 ========
+Training...
+
+  Average training loss: 0.1255
+  Training epoch took: 0:28:52
+
+Running Validation...
+  Accuracy: 0.849656334231805976386909
+  Validation Loss: 0.5292
+  Validation took: 0:02:57
+
+Training complete!
+Total training took 2:07:25 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1               0.38         0.34           0.85       0:28:49         0:02:57
+2               0.27         0.35           0.85       0:28:58         0:02:57
+3               0.19         0.41           0.85       0:28:59         0:02:56
+4               0.13         0.53           0.85       0:28:52         0:02:57
+
+
+####################
+
+run_BERT(2, data, model, (optim.AdamW, {'lr':1e-5, 'eps':1e-8}), scheduler=True)
+There are 2 GPU(s) available.
+We will use the GPU: Tesla T4
+
+======== Epoch 1 / 2 ========
+Training...
+
+  Average training loss: 0.3822
+  Training epoch took: 0:29:11
+
+Running Validation...
+  Accuracy: 0.849353099730458249716492
+  Validation Loss: 0.3454
+  Validation took: 0:02:58
+
+======== Epoch 2 / 2 ========
+Training...
+
+  Average training loss: 0.3031
+  Training epoch took: 0:29:23
+
+Running Validation...
+  Accuracy: 0.853032345013477022455106
+  Validation Loss: 0.3490
+  Validation took: 0:02:58
+
+Training complete!
+Total training took 1:04:30 (h:mm:ss)
+       Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+epoch                                                                         
+1               0.38         0.35           0.85       0:29:11         0:02:58
+2               0.30         0.35           0.85       0:29:23         0:02:58

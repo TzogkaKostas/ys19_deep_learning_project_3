@@ -1,0 +1,618 @@
+7.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s 3 0.00s - to python to disable frozen modules.
+7.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 7 0.00s - to python to disable frozen modules.
+8.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+31.3s 9 2025-05-21 15:50:23.957100: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+31.3s 10 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+31.3s 11 E0000 00:00:1747842624.183967      19 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+31.3s 12 E0000 00:00:1747842624.254118      19 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+31.5s 13 2025-05-21 15:50:23.957100: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:477] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+31.5s 14 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+31.5s 15 E0000 00:00:1747842624.183967      19 cuda_dnn.cc:8310] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+31.5s 16 E0000 00:00:1747842624.254118      19 cuda_blas.cc:1418] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+110.6s 17 Truncation was not explicitly activated but `max_length` is provided a specific value, please use `truncation=True` to explicitly truncate examples to max length. Defaulting to 'longest_first' truncation strategy. If you encode pairs of sequences (GLUE-style) with the tokenizer you can select this strategy more precisely by providing a specific strategy to `truncation`.
+110.8s 18 Max sentence length:  304
+110.8s 19 /usr/local/lib/python3.11/dist-packages/transformers/tokenization_utils_base.py:2700: FutureWarning: The `pad_to_max_length` argument is deprecated and will be removed in a future version, use `padding=True` or `padding='longest'` to pad to the longest sequence in the batch, or use `padding='max_length'` to pad to a max length. In this case, you can give a specific length with `max_length` (e.g. `max_length=45`) or leave max_length to None to pad to the maximal input size of the model (e.g. 512 for Bert).
+110.8s 20 warnings.warn(
+231.5s 21 Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+231.5s 22 You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+231.7s 23 There are 2 GPU(s) available.
+231.7s 24 We will use the GPU: Tesla T4
+232.0s 25 
+232.0s 26 ======== Epoch 1 / 4 ========
+232.0s 27 Training...
+288.3s 28 Batch    40  of  4,638.    Elapsed: 0:00:56.
+350.2s 29 Batch    80  of  4,638.    Elapsed: 0:01:58.
+416.1s 30 Batch   120  of  4,638.    Elapsed: 0:03:04.
+481.5s 31 Batch   160  of  4,638.    Elapsed: 0:04:09.
+546.9s 32 Batch   200  of  4,638.    Elapsed: 0:05:15.
+612.2s 33 Batch   240  of  4,638.    Elapsed: 0:06:20.
+677.8s 34 Batch   280  of  4,638.    Elapsed: 0:07:26.
+743.2s 35 Batch   320  of  4,638.    Elapsed: 0:08:31.
+808.5s 36 Batch   360  of  4,638.    Elapsed: 0:09:37.
+873.9s 37 Batch   400  of  4,638.    Elapsed: 0:10:42.
+939.4s 38 Batch   440  of  4,638.    Elapsed: 0:11:47.
+1004.9s 39 Batch   480  of  4,638.    Elapsed: 0:12:53.
+1070.4s 40 Batch   520  of  4,638.    Elapsed: 0:13:58.
+1135.8s 41 Batch   560  of  4,638.    Elapsed: 0:15:04.
+1201.2s 42 Batch   600  of  4,638.    Elapsed: 0:16:09.
+1266.6s 43 Batch   640  of  4,638.    Elapsed: 0:17:15.
+1331.9s 44 Batch   680  of  4,638.    Elapsed: 0:18:20.
+1397.3s 45 Batch   720  of  4,638.    Elapsed: 0:19:25.
+1462.6s 46 Batch   760  of  4,638.    Elapsed: 0:20:31.
+1528.1s 47 Batch   800  of  4,638.    Elapsed: 0:21:36.
+1593.5s 48 Batch   840  of  4,638.    Elapsed: 0:22:41.
+1659.0s 49 Batch   880  of  4,638.    Elapsed: 0:23:47.
+1724.5s 50 Batch   920  of  4,638.    Elapsed: 0:24:52.
+1790.0s 51 Batch   960  of  4,638.    Elapsed: 0:25:58.
+1855.4s 52 Batch 1,000  of  4,638.    Elapsed: 0:27:03.
+1920.8s 53 Batch 1,040  of  4,638.    Elapsed: 0:28:09.
+1986.2s 54 Batch 1,080  of  4,638.    Elapsed: 0:29:14.
+2051.5s 55 Batch 1,120  of  4,638.    Elapsed: 0:30:20.
+2116.9s 56 Batch 1,160  of  4,638.    Elapsed: 0:31:25.
+2182.3s 57 Batch 1,200  of  4,638.    Elapsed: 0:32:30.
+2247.6s 58 Batch 1,240  of  4,638.    Elapsed: 0:33:36.
+2313.0s 59 Batch 1,280  of  4,638.    Elapsed: 0:34:41.
+2378.2s 60 Batch 1,320  of  4,638.    Elapsed: 0:35:46.
+2443.5s 61 Batch 1,360  of  4,638.    Elapsed: 0:36:51.
+2508.8s 62 Batch 1,400  of  4,638.    Elapsed: 0:37:57.
+2574.1s 63 Batch 1,440  of  4,638.    Elapsed: 0:39:02.
+2639.4s 64 Batch 1,480  of  4,638.    Elapsed: 0:40:07.
+2704.7s 65 Batch 1,520  of  4,638.    Elapsed: 0:41:13.
+2770.1s 66 Batch 1,560  of  4,638.    Elapsed: 0:42:18.
+2835.5s 67 Batch 1,600  of  4,638.    Elapsed: 0:43:23.
+2900.9s 68 Batch 1,640  of  4,638.    Elapsed: 0:44:29.
+2966.3s 69 Batch 1,680  of  4,638.    Elapsed: 0:45:34.
+3031.7s 70 Batch 1,720  of  4,638.    Elapsed: 0:46:40.
+3097.1s 71 Batch 1,760  of  4,638.    Elapsed: 0:47:45.
+3162.4s 72 Batch 1,800  of  4,638.    Elapsed: 0:48:50.
+3227.7s 73 Batch 1,840  of  4,638.    Elapsed: 0:49:56.
+3292.9s 74 Batch 1,880  of  4,638.    Elapsed: 0:51:01.
+3358.2s 75 Batch 1,920  of  4,638.    Elapsed: 0:52:06.
+3423.4s 76 Batch 1,960  of  4,638.    Elapsed: 0:53:11.
+3488.8s 77 Batch 2,000  of  4,638.    Elapsed: 0:54:17.
+3554.1s 78 Batch 2,040  of  4,638.    Elapsed: 0:55:22.
+3619.5s 79 Batch 2,080  of  4,638.    Elapsed: 0:56:27.
+3685.0s 80 Batch 2,120  of  4,638.    Elapsed: 0:57:33.
+3750.3s 81 Batch 2,160  of  4,638.    Elapsed: 0:58:38.
+3815.6s 82 Batch 2,200  of  4,638.    Elapsed: 0:59:44.
+3881.1s 83 Batch 2,240  of  4,638.    Elapsed: 1:00:49.
+3946.5s 84 Batch 2,280  of  4,638.    Elapsed: 1:01:54.
+4011.9s 85 Batch 2,320  of  4,638.    Elapsed: 1:03:00.
+4077.2s 86 Batch 2,360  of  4,638.    Elapsed: 1:04:05.
+4142.6s 87 Batch 2,400  of  4,638.    Elapsed: 1:05:11.
+4207.9s 88 Batch 2,440  of  4,638.    Elapsed: 1:06:16.
+4273.3s 89 Batch 2,480  of  4,638.    Elapsed: 1:07:21.
+4338.8s 90 Batch 2,520  of  4,638.    Elapsed: 1:08:27.
+4404.3s 91 Batch 2,560  of  4,638.    Elapsed: 1:09:32.
+4469.8s 92 Batch 2,600  of  4,638.    Elapsed: 1:10:38.
+4535.1s 93 Batch 2,640  of  4,638.    Elapsed: 1:11:43.
+4600.4s 94 Batch 2,680  of  4,638.    Elapsed: 1:12:48.
+4665.7s 95 Batch 2,720  of  4,638.    Elapsed: 1:13:54.
+4731.0s 96 Batch 2,760  of  4,638.    Elapsed: 1:14:59.
+4796.3s 97 Batch 2,800  of  4,638.    Elapsed: 1:16:04.
+4861.6s 98 Batch 2,840  of  4,638.    Elapsed: 1:17:10.
+4927.0s 99 Batch 2,880  of  4,638.    Elapsed: 1:18:15.
+4992.6s 100 Batch 2,920  of  4,638.    Elapsed: 1:19:21.
+5058.0s 101 Batch 2,960  of  4,638.    Elapsed: 1:20:26.
+5123.3s 102 Batch 3,000  of  4,638.    Elapsed: 1:21:31.
+5188.6s 103 Batch 3,040  of  4,638.    Elapsed: 1:22:37.
+5254.1s 104 Batch 3,080  of  4,638.    Elapsed: 1:23:42.
+5319.6s 105 Batch 3,120  of  4,638.    Elapsed: 1:24:48.
+5384.8s 106 Batch 3,160  of  4,638.    Elapsed: 1:25:53.
+5450.1s 107 Batch 3,200  of  4,638.    Elapsed: 1:26:58.
+5515.3s 108 Batch 3,240  of  4,638.    Elapsed: 1:28:03.
+5580.6s 109 Batch 3,280  of  4,638.    Elapsed: 1:29:09.
+5646.1s 110 Batch 3,320  of  4,638.    Elapsed: 1:30:14.
+5711.6s 111 Batch 3,360  of  4,638.    Elapsed: 1:31:20.
+5777.1s 112 Batch 3,400  of  4,638.    Elapsed: 1:32:25.
+5842.5s 113 Batch 3,440  of  4,638.    Elapsed: 1:33:30.
+5907.8s 114 Batch 3,480  of  4,638.    Elapsed: 1:34:36.
+5973.2s 115 Batch 3,520  of  4,638.    Elapsed: 1:35:41.
+6038.6s 116 Batch 3,560  of  4,638.    Elapsed: 1:36:47.
+6104.2s 117 Batch 3,600  of  4,638.    Elapsed: 1:37:52.
+6169.7s 118 Batch 3,640  of  4,638.    Elapsed: 1:38:58.
+6235.3s 119 Batch 3,680  of  4,638.    Elapsed: 1:40:03.
+6300.8s 120 Batch 3,720  of  4,638.    Elapsed: 1:41:09.
+6366.3s 121 Batch 3,760  of  4,638.    Elapsed: 1:42:14.
+6431.8s 122 Batch 3,800  of  4,638.    Elapsed: 1:43:20.
+6497.2s 123 Batch 3,840  of  4,638.    Elapsed: 1:44:25.
+6562.4s 124 Batch 3,880  of  4,638.    Elapsed: 1:45:30.
+6627.7s 125 Batch 3,920  of  4,638.    Elapsed: 1:46:36.
+6693.2s 126 Batch 3,960  of  4,638.    Elapsed: 1:47:41.
+6758.7s 127 Batch 4,000  of  4,638.    Elapsed: 1:48:47.
+6823.9s 128 Batch 4,040  of  4,638.    Elapsed: 1:49:52.
+6889.3s 129 Batch 4,080  of  4,638.    Elapsed: 1:50:57.
+6954.8s 130 Batch 4,120  of  4,638.    Elapsed: 1:52:03.
+7020.4s 131 Batch 4,160  of  4,638.    Elapsed: 1:53:08.
+7085.7s 132 Batch 4,200  of  4,638.    Elapsed: 1:54:14.
+7151.1s 133 Batch 4,240  of  4,638.    Elapsed: 1:55:19.
+7216.6s 134 Batch 4,280  of  4,638.    Elapsed: 1:56:25.
+7282.2s 135 Batch 4,320  of  4,638.    Elapsed: 1:57:30.
+7347.7s 136 Batch 4,360  of  4,638.    Elapsed: 1:58:36.
+7413.1s 137 Batch 4,400  of  4,638.    Elapsed: 1:59:41.
+7478.5s 138 Batch 4,440  of  4,638.    Elapsed: 2:00:47.
+7543.9s 139 Batch 4,480  of  4,638.    Elapsed: 2:01:52.
+7609.2s 140 Batch 4,520  of  4,638.    Elapsed: 2:02:57.
+7674.7s 141 Batch 4,560  of  4,638.    Elapsed: 2:04:03.
+7740.1s 142 Batch 4,600  of  4,638.    Elapsed: 2:05:08.
+7801.6s 143 
+7801.6s 144 Average training loss: 0.3789
+7801.6s 145 Training epoch took: 2:06:10
+7801.6s 146 
+7801.6s 147 Running Validation...
+8591.7s 148 Accuracy: 0.851688005390835556340789
+8591.7s 149 Validation Loss: 0.3383
+8591.7s 150 Validation took: 0:13:10
+8591.7s 151 
+8591.7s 152 ======== Epoch 2 / 4 ========
+8591.7s 153 Training...
+8656.0s 154 Batch    40  of  4,638.    Elapsed: 0:01:04.
+8721.6s 155 Batch    80  of  4,638.    Elapsed: 0:02:10.
+8787.0s 156 Batch   120  of  4,638.    Elapsed: 0:03:15.
+8852.6s 157 Batch   160  of  4,638.    Elapsed: 0:04:21.
+8918.2s 158 Batch   200  of  4,638.    Elapsed: 0:05:26.
+8983.7s 159 Batch   240  of  4,638.    Elapsed: 0:06:32.
+9049.0s 160 Batch   280  of  4,638.    Elapsed: 0:07:37.
+9114.6s 161 Batch   320  of  4,638.    Elapsed: 0:08:43.
+9179.8s 162 Batch   360  of  4,638.    Elapsed: 0:09:48.
+9245.1s 163 Batch   400  of  4,638.    Elapsed: 0:10:53.
+9310.5s 164 Batch   440  of  4,638.    Elapsed: 0:11:59.
+9375.9s 165 Batch   480  of  4,638.    Elapsed: 0:13:04.
+9441.4s 166 Batch   520  of  4,638.    Elapsed: 0:14:10.
+9506.8s 167 Batch   560  of  4,638.    Elapsed: 0:15:15.
+9572.2s 168 Batch   600  of  4,638.    Elapsed: 0:16:20.
+9637.7s 169 Batch   640  of  4,638.    Elapsed: 0:17:26.
+9703.0s 170 Batch   680  of  4,638.    Elapsed: 0:18:31.
+9768.3s 171 Batch   720  of  4,638.    Elapsed: 0:19:37.
+9833.7s 172 Batch   760  of  4,638.    Elapsed: 0:20:42.
+9899.2s 173 Batch   800  of  4,638.    Elapsed: 0:21:47.
+9964.6s 174 Batch   840  of  4,638.    Elapsed: 0:22:53.
+10030.0s 175 Batch   880  of  4,638.    Elapsed: 0:23:58.
+10095.5s 176 Batch   920  of  4,638.    Elapsed: 0:25:04.
+10161.0s 177 Batch   960  of  4,638.    Elapsed: 0:26:09.
+10226.3s 178 Batch 1,000  of  4,638.    Elapsed: 0:27:15.
+10291.6s 179 Batch 1,040  of  4,638.    Elapsed: 0:28:20.
+10356.9s 180 Batch 1,080  of  4,638.    Elapsed: 0:29:25.
+10422.3s 181 Batch 1,120  of  4,638.    Elapsed: 0:30:31.
+10487.7s 182 Batch 1,160  of  4,638.    Elapsed: 0:31:36.
+10553.0s 183 Batch 1,200  of  4,638.    Elapsed: 0:32:41.
+10618.4s 184 Batch 1,240  of  4,638.    Elapsed: 0:33:47.
+10683.8s 185 Batch 1,280  of  4,638.    Elapsed: 0:34:52.
+10749.1s 186 Batch 1,320  of  4,638.    Elapsed: 0:35:57.
+10814.4s 187 Batch 1,360  of  4,638.    Elapsed: 0:37:03.
+10879.9s 188 Batch 1,400  of  4,638.    Elapsed: 0:38:08.
+10945.4s 189 Batch 1,440  of  4,638.    Elapsed: 0:39:14.
+11011.1s 190 Batch 1,480  of  4,638.    Elapsed: 0:40:19.
+11076.4s 191 Batch 1,520  of  4,638.    Elapsed: 0:41:25.
+11141.7s 192 Batch 1,560  of  4,638.    Elapsed: 0:42:30.
+11207.2s 193 Batch 1,600  of  4,638.    Elapsed: 0:43:36.
+11272.8s 194 Batch 1,640  of  4,638.    Elapsed: 0:44:41.
+11338.2s 195 Batch 1,680  of  4,638.    Elapsed: 0:45:46.
+11403.6s 196 Batch 1,720  of  4,638.    Elapsed: 0:46:52.
+11469.1s 197 Batch 1,760  of  4,638.    Elapsed: 0:47:57.
+11534.7s 198 Batch 1,800  of  4,638.    Elapsed: 0:49:03.
+11600.3s 199 Batch 1,840  of  4,638.    Elapsed: 0:50:09.
+11665.7s 200 Batch 1,880  of  4,638.    Elapsed: 0:51:14.
+11731.0s 201 Batch 1,920  of  4,638.    Elapsed: 0:52:19.
+11796.5s 202 Batch 1,960  of  4,638.    Elapsed: 0:53:25.
+11861.9s 203 Batch 2,000  of  4,638.    Elapsed: 0:54:30.
+11927.1s 204 Batch 2,040  of  4,638.    Elapsed: 0:55:35.
+11992.6s 205 Batch 2,080  of  4,638.    Elapsed: 0:56:41.
+12058.2s 206 Batch 2,120  of  4,638.    Elapsed: 0:57:46.
+12123.7s 207 Batch 2,160  of  4,638.    Elapsed: 0:58:52.
+12189.1s 208 Batch 2,200  of  4,638.    Elapsed: 0:59:57.
+12254.7s 209 Batch 2,240  of  4,638.    Elapsed: 1:01:03.
+12320.2s 210 Batch 2,280  of  4,638.    Elapsed: 1:02:08.
+12385.8s 211 Batch 2,320  of  4,638.    Elapsed: 1:03:14.
+12451.4s 212 Batch 2,360  of  4,638.    Elapsed: 1:04:20.
+12516.8s 213 Batch 2,400  of  4,638.    Elapsed: 1:05:25.
+12582.2s 214 Batch 2,440  of  4,638.    Elapsed: 1:06:30.
+12647.7s 215 Batch 2,480  of  4,638.    Elapsed: 1:07:36.
+12713.3s 216 Batch 2,520  of  4,638.    Elapsed: 1:08:42.
+12778.8s 217 Batch 2,560  of  4,638.    Elapsed: 1:09:47.
+12844.2s 218 Batch 2,600  of  4,638.    Elapsed: 1:10:52.
+12909.6s 219 Batch 2,640  of  4,638.    Elapsed: 1:11:58.
+12975.2s 220 Batch 2,680  of  4,638.    Elapsed: 1:13:03.
+13040.6s 221 Batch 2,720  of  4,638.    Elapsed: 1:14:09.
+13105.9s 222 Batch 2,760  of  4,638.    Elapsed: 1:15:14.
+13171.5s 223 Batch 2,800  of  4,638.    Elapsed: 1:16:20.
+13236.9s 224 Batch 2,840  of  4,638.    Elapsed: 1:17:25.
+13302.3s 225 Batch 2,880  of  4,638.    Elapsed: 1:18:31.
+13367.8s 226 Batch 2,920  of  4,638.    Elapsed: 1:19:36.
+13433.2s 227 Batch 2,960  of  4,638.    Elapsed: 1:20:41.
+13498.6s 228 Batch 3,000  of  4,638.    Elapsed: 1:21:47.
+13563.9s 229 Batch 3,040  of  4,638.    Elapsed: 1:22:52.
+13629.2s 230 Batch 3,080  of  4,638.    Elapsed: 1:23:58.
+13694.5s 231 Batch 3,120  of  4,638.    Elapsed: 1:25:03.
+13760.1s 232 Batch 3,160  of  4,638.    Elapsed: 1:26:08.
+13825.5s 233 Batch 3,200  of  4,638.    Elapsed: 1:27:14.
+13891.1s 234 Batch 3,240  of  4,638.    Elapsed: 1:28:19.
+13956.7s 235 Batch 3,280  of  4,638.    Elapsed: 1:29:25.
+14022.1s 236 Batch 3,320  of  4,638.    Elapsed: 1:30:30.
+14087.6s 237 Batch 3,360  of  4,638.    Elapsed: 1:31:36.
+14153.2s 238 Batch 3,400  of  4,638.    Elapsed: 1:32:41.
+14218.6s 239 Batch 3,440  of  4,638.    Elapsed: 1:33:47.
+14283.8s 240 Batch 3,480  of  4,638.    Elapsed: 1:34:52.
+14349.4s 241 Batch 3,520  of  4,638.    Elapsed: 1:35:58.
+14414.9s 242 Batch 3,560  of  4,638.    Elapsed: 1:37:03.
+14480.5s 243 Batch 3,600  of  4,638.    Elapsed: 1:38:09.
+14546.1s 244 Batch 3,640  of  4,638.    Elapsed: 1:39:14.
+14611.5s 245 Batch 3,680  of  4,638.    Elapsed: 1:40:20.
+14676.9s 246 Batch 3,720  of  4,638.    Elapsed: 1:41:25.
+14742.4s 247 Batch 3,760  of  4,638.    Elapsed: 1:42:31.
+14808.0s 248 Batch 3,800  of  4,638.    Elapsed: 1:43:36.
+14873.6s 249 Batch 3,840  of  4,638.    Elapsed: 1:44:42.
+14939.0s 250 Batch 3,880  of  4,638.    Elapsed: 1:45:47.
+15004.4s 251 Batch 3,920  of  4,638.    Elapsed: 1:46:53.
+15069.9s 252 Batch 3,960  of  4,638.    Elapsed: 1:47:58.
+15135.3s 253 Batch 4,000  of  4,638.    Elapsed: 1:49:04.
+15200.8s 254 Batch 4,040  of  4,638.    Elapsed: 1:50:09.
+15266.3s 255 Batch 4,080  of  4,638.    Elapsed: 1:51:15.
+15331.7s 256 Batch 4,120  of  4,638.    Elapsed: 1:52:20.
+15397.3s 257 Batch 4,160  of  4,638.    Elapsed: 1:53:26.
+15462.7s 258 Batch 4,200  of  4,638.    Elapsed: 1:54:31.
+15528.1s 259 Batch 4,240  of  4,638.    Elapsed: 1:55:36.
+15593.6s 260 Batch 4,280  of  4,638.    Elapsed: 1:56:42.
+15659.2s 261 Batch 4,320  of  4,638.    Elapsed: 1:57:47.
+15724.5s 262 Batch 4,360  of  4,638.    Elapsed: 1:58:53.
+15790.0s 263 Batch 4,400  of  4,638.    Elapsed: 1:59:58.
+15855.6s 264 Batch 4,440  of  4,638.    Elapsed: 2:01:04.
+15921.1s 265 Batch 4,480  of  4,638.    Elapsed: 2:02:09.
+15986.5s 266 Batch 4,520  of  4,638.    Elapsed: 2:03:15.
+16052.0s 267 Batch 4,560  of  4,638.    Elapsed: 2:04:20.
+16117.3s 268 Batch 4,600  of  4,638.    Elapsed: 2:05:26.
+16179.0s 269 
+16179.0s 270 Average training loss: 0.2736
+16179.0s 271 Training epoch took: 2:06:27
+16179.0s 272 
+16179.0s 273 Running Validation...
+16968.1s 274 Accuracy: 0.853881401617250679336735
+16968.1s 275 Validation Loss: 0.3465
+16968.1s 276 Validation took: 0:13:09
+16968.1s 277 
+16968.1s 278 ======== Epoch 3 / 4 ========
+16968.1s 279 Training...
+17032.5s 280 Batch    40  of  4,638.    Elapsed: 0:01:04.
+17098.1s 281 Batch    80  of  4,638.    Elapsed: 0:02:10.
+17163.4s 282 Batch   120  of  4,638.    Elapsed: 0:03:15.
+17228.7s 283 Batch   160  of  4,638.    Elapsed: 0:04:21.
+17294.2s 284 Batch   200  of  4,638.    Elapsed: 0:05:26.
+17359.8s 285 Batch   240  of  4,638.    Elapsed: 0:06:32.
+17425.3s 286 Batch   280  of  4,638.    Elapsed: 0:07:37.
+17490.9s 287 Batch   320  of  4,638.    Elapsed: 0:08:43.
+17556.2s 288 Batch   360  of  4,638.    Elapsed: 0:09:48.
+17621.6s 289 Batch   400  of  4,638.    Elapsed: 0:10:53.
+17687.0s 290 Batch   440  of  4,638.    Elapsed: 0:11:59.
+17752.5s 291 Batch   480  of  4,638.    Elapsed: 0:13:04.
+17817.9s 292 Batch   520  of  4,638.    Elapsed: 0:14:10.
+17883.4s 293 Batch   560  of  4,638.    Elapsed: 0:15:15.
+17948.9s 294 Batch   600  of  4,638.    Elapsed: 0:16:21.
+18014.5s 295 Batch   640  of  4,638.    Elapsed: 0:17:26.
+18080.0s 296 Batch   680  of  4,638.    Elapsed: 0:18:32.
+18145.6s 297 Batch   720  of  4,638.    Elapsed: 0:19:37.
+18211.1s 298 Batch   760  of  4,638.    Elapsed: 0:20:43.
+18276.7s 299 Batch   800  of  4,638.    Elapsed: 0:21:49.
+18342.3s 300 Batch   840  of  4,638.    Elapsed: 0:22:54.
+18407.7s 301 Batch   880  of  4,638.    Elapsed: 0:24:00.
+18472.9s 302 Batch   920  of  4,638.    Elapsed: 0:25:05.
+18538.4s 303 Batch   960  of  4,638.    Elapsed: 0:26:10.
+18603.7s 304 Batch 1,000  of  4,638.    Elapsed: 0:27:16.
+18669.3s 305 Batch 1,040  of  4,638.    Elapsed: 0:28:21.
+18734.8s 306 Batch 1,080  of  4,638.    Elapsed: 0:29:27.
+18800.4s 307 Batch 1,120  of  4,638.    Elapsed: 0:30:32.
+18865.8s 308 Batch 1,160  of  4,638.    Elapsed: 0:31:38.
+18931.2s 309 Batch 1,200  of  4,638.    Elapsed: 0:32:43.
+18996.7s 310 Batch 1,240  of  4,638.    Elapsed: 0:33:49.
+19062.1s 311 Batch 1,280  of  4,638.    Elapsed: 0:34:54.
+19127.5s 312 Batch 1,320  of  4,638.    Elapsed: 0:35:59.
+19193.1s 313 Batch 1,360  of  4,638.    Elapsed: 0:37:05.
+19258.6s 314 Batch 1,400  of  4,638.    Elapsed: 0:38:11.
+19324.2s 315 Batch 1,440  of  4,638.    Elapsed: 0:39:16.
+19389.8s 316 Batch 1,480  of  4,638.    Elapsed: 0:40:22.
+19455.2s 317 Batch 1,520  of  4,638.    Elapsed: 0:41:27.
+19520.7s 318 Batch 1,560  of  4,638.    Elapsed: 0:42:33.
+19586.3s 319 Batch 1,600  of  4,638.    Elapsed: 0:43:38.
+19651.9s 320 Batch 1,640  of  4,638.    Elapsed: 0:44:44.
+19717.5s 321 Batch 1,680  of  4,638.    Elapsed: 0:45:49.
+19782.9s 322 Batch 1,720  of  4,638.    Elapsed: 0:46:55.
+19848.3s 323 Batch 1,760  of  4,638.    Elapsed: 0:48:00.
+19913.8s 324 Batch 1,800  of  4,638.    Elapsed: 0:49:06.
+19979.4s 325 Batch 1,840  of  4,638.    Elapsed: 0:50:11.
+20045.0s 326 Batch 1,880  of  4,638.    Elapsed: 0:51:17.
+20110.4s 327 Batch 1,920  of  4,638.    Elapsed: 0:52:22.
+20175.7s 328 Batch 1,960  of  4,638.    Elapsed: 0:53:28.
+20241.3s 329 Batch 2,000  of  4,638.    Elapsed: 0:54:33.
+20306.9s 330 Batch 2,040  of  4,638.    Elapsed: 0:55:39.
+20372.4s 331 Batch 2,080  of  4,638.    Elapsed: 0:56:44.
+20437.8s 332 Batch 2,120  of  4,638.    Elapsed: 0:57:50.
+20503.1s 333 Batch 2,160  of  4,638.    Elapsed: 0:58:55.
+20568.6s 334 Batch 2,200  of  4,638.    Elapsed: 1:00:00.
+20634.1s 335 Batch 2,240  of  4,638.    Elapsed: 1:01:06.
+20699.5s 336 Batch 2,280  of  4,638.    Elapsed: 1:02:11.
+20764.9s 337 Batch 2,320  of  4,638.    Elapsed: 1:03:17.
+20830.5s 338 Batch 2,360  of  4,638.    Elapsed: 1:04:22.
+20896.1s 339 Batch 2,400  of  4,638.    Elapsed: 1:05:28.
+20961.6s 340 Batch 2,440  of  4,638.    Elapsed: 1:06:34.
+21027.1s 341 Batch 2,480  of  4,638.    Elapsed: 1:07:39.
+21092.6s 342 Batch 2,520  of  4,638.    Elapsed: 1:08:44.
+21158.1s 343 Batch 2,560  of  4,638.    Elapsed: 1:09:50.
+21223.7s 344 Batch 2,600  of  4,638.    Elapsed: 1:10:56.
+21289.3s 345 Batch 2,640  of  4,638.    Elapsed: 1:12:01.
+21354.8s 346 Batch 2,680  of  4,638.    Elapsed: 1:13:07.
+21420.2s 347 Batch 2,720  of  4,638.    Elapsed: 1:14:12.
+21485.8s 348 Batch 2,760  of  4,638.    Elapsed: 1:15:18.
+21551.3s 349 Batch 2,800  of  4,638.    Elapsed: 1:16:23.
+21616.9s 350 Batch 2,840  of  4,638.    Elapsed: 1:17:29.
+21682.5s 351 Batch 2,880  of  4,638.    Elapsed: 1:18:34.
+21747.9s 352 Batch 2,920  of  4,638.    Elapsed: 1:19:40.
+21813.3s 353 Batch 2,960  of  4,638.    Elapsed: 1:20:45.
+21878.7s 354 Batch 3,000  of  4,638.    Elapsed: 1:21:51.
+21944.0s 355 Batch 3,040  of  4,638.    Elapsed: 1:22:56.
+22009.6s 356 Batch 3,080  of  4,638.    Elapsed: 1:24:01.
+22075.1s 357 Batch 3,120  of  4,638.    Elapsed: 1:25:07.
+22140.7s 358 Batch 3,160  of  4,638.    Elapsed: 1:26:13.
+22206.0s 359 Batch 3,200  of  4,638.    Elapsed: 1:27:18.
+22271.5s 360 Batch 3,240  of  4,638.    Elapsed: 1:28:23.
+22337.0s 361 Batch 3,280  of  4,638.    Elapsed: 1:29:29.
+22402.3s 362 Batch 3,320  of  4,638.    Elapsed: 1:30:34.
+22467.9s 363 Batch 3,360  of  4,638.    Elapsed: 1:31:40.
+22533.3s 364 Batch 3,400  of  4,638.    Elapsed: 1:32:45.
+22598.9s 365 Batch 3,440  of  4,638.    Elapsed: 1:33:51.
+22664.5s 366 Batch 3,480  of  4,638.    Elapsed: 1:34:56.
+22730.1s 367 Batch 3,520  of  4,638.    Elapsed: 1:36:02.
+22795.5s 368 Batch 3,560  of  4,638.    Elapsed: 1:37:07.
+22860.8s 369 Batch 3,600  of  4,638.    Elapsed: 1:38:13.
+22926.3s 370 Batch 3,640  of  4,638.    Elapsed: 1:39:18.
+22991.9s 371 Batch 3,680  of  4,638.    Elapsed: 1:40:24.
+23057.4s 372 Batch 3,720  of  4,638.    Elapsed: 1:41:29.
+23122.8s 373 Batch 3,760  of  4,638.    Elapsed: 1:42:35.
+23188.4s 374 Batch 3,800  of  4,638.    Elapsed: 1:43:40.
+23253.9s 375 Batch 3,840  of  4,638.    Elapsed: 1:44:46.
+23319.1s 376 Batch 3,880  of  4,638.    Elapsed: 1:45:51.
+23384.5s 377 Batch 3,920  of  4,638.    Elapsed: 1:46:56.
+23450.1s 378 Batch 3,960  of  4,638.    Elapsed: 1:48:02.
+23515.6s 379 Batch 4,000  of  4,638.    Elapsed: 1:49:07.
+23581.1s 380 Batch 4,040  of  4,638.    Elapsed: 1:50:13.
+23646.5s 381 Batch 4,080  of  4,638.    Elapsed: 1:51:18.
+23711.9s 382 Batch 4,120  of  4,638.    Elapsed: 1:52:24.
+23777.5s 383 Batch 4,160  of  4,638.    Elapsed: 1:53:29.
+23842.9s 384 Batch 4,200  of  4,638.    Elapsed: 1:54:35.
+23908.2s 385 Batch 4,240  of  4,638.    Elapsed: 1:55:40.
+23973.6s 386 Batch 4,280  of  4,638.    Elapsed: 1:56:45.
+24039.1s 387 Batch 4,320  of  4,638.    Elapsed: 1:57:51.
+24104.7s 388 Batch 4,360  of  4,638.    Elapsed: 1:58:57.
+24170.1s 389 Batch 4,400  of  4,638.    Elapsed: 2:00:02.
+24235.5s 390 Batch 4,440  of  4,638.    Elapsed: 2:01:07.
+24301.1s 391 Batch 4,480  of  4,638.    Elapsed: 2:02:13.
+24366.5s 392 Batch 4,520  of  4,638.    Elapsed: 2:03:18.
+24431.8s 393 Batch 4,560  of  4,638.    Elapsed: 2:04:24.
+24497.1s 394 Batch 4,600  of  4,638.    Elapsed: 2:05:29.
+24558.7s 395 
+24558.7s 396 Average training loss: 0.1872
+24558.7s 397 Training epoch took: 2:06:31
+24558.7s 398 
+24558.7s 399 Running Validation...
+25350.8s 400 Accuracy: 0.851822776280323545883277
+25350.8s 401 Validation Loss: 0.4253
+25350.8s 402 Validation took: 0:13:12
+25350.8s 403 
+25350.8s 404 ======== Epoch 4 / 4 ========
+25350.8s 405 Training...
+25415.1s 406 Batch    40  of  4,638.    Elapsed: 0:01:04.
+25480.4s 407 Batch    80  of  4,638.    Elapsed: 0:02:10.
+25546.0s 408 Batch   120  of  4,638.    Elapsed: 0:03:15.
+25611.5s 409 Batch   160  of  4,638.    Elapsed: 0:04:21.
+25677.0s 410 Batch   200  of  4,638.    Elapsed: 0:05:26.
+25742.5s 411 Batch   240  of  4,638.    Elapsed: 0:06:32.
+25808.0s 412 Batch   280  of  4,638.    Elapsed: 0:07:37.
+25873.5s 413 Batch   320  of  4,638.    Elapsed: 0:08:43.
+25939.0s 414 Batch   360  of  4,638.    Elapsed: 0:09:48.
+26004.4s 415 Batch   400  of  4,638.    Elapsed: 0:10:54.
+26069.9s 416 Batch   440  of  4,638.    Elapsed: 0:11:59.
+26135.2s 417 Batch   480  of  4,638.    Elapsed: 0:13:04.
+26200.8s 418 Batch   520  of  4,638.    Elapsed: 0:14:10.
+26266.1s 419 Batch   560  of  4,638.    Elapsed: 0:15:15.
+26331.5s 420 Batch   600  of  4,638.    Elapsed: 0:16:21.
+26397.1s 421 Batch   640  of  4,638.    Elapsed: 0:17:26.
+26462.6s 422 Batch   680  of  4,638.    Elapsed: 0:18:32.
+26527.9s 423 Batch   720  of  4,638.    Elapsed: 0:19:37.
+26593.5s 424 Batch   760  of  4,638.    Elapsed: 0:20:43.
+26658.9s 425 Batch   800  of  4,638.    Elapsed: 0:21:48.
+26724.4s 426 Batch   840  of  4,638.    Elapsed: 0:22:54.
+26789.9s 427 Batch   880  of  4,638.    Elapsed: 0:23:59.
+26855.4s 428 Batch   920  of  4,638.    Elapsed: 0:25:05.
+26920.8s 429 Batch   960  of  4,638.    Elapsed: 0:26:10.
+26986.3s 430 Batch 1,000  of  4,638.    Elapsed: 0:27:16.
+27051.9s 431 Batch 1,040  of  4,638.    Elapsed: 0:28:21.
+27117.5s 432 Batch 1,080  of  4,638.    Elapsed: 0:29:27.
+27183.0s 433 Batch 1,120  of  4,638.    Elapsed: 0:30:32.
+27248.5s 434 Batch 1,160  of  4,638.    Elapsed: 0:31:38.
+27314.1s 435 Batch 1,200  of  4,638.    Elapsed: 0:32:43.
+27379.6s 436 Batch 1,240  of  4,638.    Elapsed: 0:33:49.
+27445.0s 437 Batch 1,280  of  4,638.    Elapsed: 0:34:54.
+27510.6s 438 Batch 1,320  of  4,638.    Elapsed: 0:36:00.
+27576.1s 439 Batch 1,360  of  4,638.    Elapsed: 0:37:05.
+27641.5s 440 Batch 1,400  of  4,638.    Elapsed: 0:38:11.
+27707.0s 441 Batch 1,440  of  4,638.    Elapsed: 0:39:16.
+27772.5s 442 Batch 1,480  of  4,638.    Elapsed: 0:40:22.
+27837.9s 443 Batch 1,520  of  4,638.    Elapsed: 0:41:27.
+27903.5s 444 Batch 1,560  of  4,638.    Elapsed: 0:42:33.
+27969.1s 445 Batch 1,600  of  4,638.    Elapsed: 0:43:38.
+28034.4s 446 Batch 1,640  of  4,638.    Elapsed: 0:44:44.
+28099.8s 447 Batch 1,680  of  4,638.    Elapsed: 0:45:49.
+28165.3s 448 Batch 1,720  of  4,638.    Elapsed: 0:46:55.
+28230.9s 449 Batch 1,760  of  4,638.    Elapsed: 0:48:00.
+28296.4s 450 Batch 1,800  of  4,638.    Elapsed: 0:49:06.
+28361.9s 451 Batch 1,840  of  4,638.    Elapsed: 0:50:11.
+28427.5s 452 Batch 1,880  of  4,638.    Elapsed: 0:51:17.
+28493.0s 453 Batch 1,920  of  4,638.    Elapsed: 0:52:22.
+28558.4s 454 Batch 1,960  of  4,638.    Elapsed: 0:53:28.
+28624.0s 455 Batch 2,000  of  4,638.    Elapsed: 0:54:33.
+28689.4s 456 Batch 2,040  of  4,638.    Elapsed: 0:55:39.
+28754.9s 457 Batch 2,080  of  4,638.    Elapsed: 0:56:44.
+28820.5s 458 Batch 2,120  of  4,638.    Elapsed: 0:57:50.
+28885.8s 459 Batch 2,160  of  4,638.    Elapsed: 0:58:55.
+28951.4s 460 Batch 2,200  of  4,638.    Elapsed: 1:00:01.
+29017.0s 461 Batch 2,240  of  4,638.    Elapsed: 1:01:06.
+29082.4s 462 Batch 2,280  of  4,638.    Elapsed: 1:02:12.
+29147.9s 463 Batch 2,320  of  4,638.    Elapsed: 1:03:17.
+29213.4s 464 Batch 2,360  of  4,638.    Elapsed: 1:04:23.
+29278.9s 465 Batch 2,400  of  4,638.    Elapsed: 1:05:28.
+29344.3s 466 Batch 2,440  of  4,638.    Elapsed: 1:06:34.
+29409.8s 467 Batch 2,480  of  4,638.    Elapsed: 1:07:39.
+29475.3s 468 Batch 2,520  of  4,638.    Elapsed: 1:08:45.
+29540.6s 469 Batch 2,560  of  4,638.    Elapsed: 1:09:50.
+29606.2s 470 Batch 2,600  of  4,638.    Elapsed: 1:10:55.
+29671.7s 471 Batch 2,640  of  4,638.    Elapsed: 1:12:01.
+29737.1s 472 Batch 2,680  of  4,638.    Elapsed: 1:13:06.
+29802.7s 473 Batch 2,720  of  4,638.    Elapsed: 1:14:12.
+29868.1s 474 Batch 2,760  of  4,638.    Elapsed: 1:15:17.
+29933.7s 475 Batch 2,800  of  4,638.    Elapsed: 1:16:23.
+29999.1s 476 Batch 2,840  of  4,638.    Elapsed: 1:17:28.
+30064.7s 477 Batch 2,880  of  4,638.    Elapsed: 1:18:34.
+30130.1s 478 Batch 2,920  of  4,638.    Elapsed: 1:19:39.
+30195.6s 479 Batch 2,960  of  4,638.    Elapsed: 1:20:45.
+30261.0s 480 Batch 3,000  of  4,638.    Elapsed: 1:21:50.
+30326.5s 481 Batch 3,040  of  4,638.    Elapsed: 1:22:56.
+30391.9s 482 Batch 3,080  of  4,638.    Elapsed: 1:24:01.
+30457.3s 483 Batch 3,120  of  4,638.    Elapsed: 1:25:07.
+30522.9s 484 Batch 3,160  of  4,638.    Elapsed: 1:26:12.
+30588.3s 485 Batch 3,200  of  4,638.    Elapsed: 1:27:18.
+30653.7s 486 Batch 3,240  of  4,638.    Elapsed: 1:28:23.
+30719.3s 487 Batch 3,280  of  4,638.    Elapsed: 1:29:29.
+30784.6s 488 Batch 3,320  of  4,638.    Elapsed: 1:30:34.
+30850.1s 489 Batch 3,360  of  4,638.    Elapsed: 1:31:39.
+30915.7s 490 Batch 3,400  of  4,638.    Elapsed: 1:32:45.
+30981.1s 491 Batch 3,440  of  4,638.    Elapsed: 1:33:50.
+31046.7s 492 Batch 3,480  of  4,638.    Elapsed: 1:34:56.
+31112.3s 493 Batch 3,520  of  4,638.    Elapsed: 1:36:02.
+31177.9s 494 Batch 3,560  of  4,638.    Elapsed: 1:37:07.
+31243.2s 495 Batch 3,600  of  4,638.    Elapsed: 1:38:12.
+31308.7s 496 Batch 3,640  of  4,638.    Elapsed: 1:39:18.
+31374.1s 497 Batch 3,680  of  4,638.    Elapsed: 1:40:23.
+31439.5s 498 Batch 3,720  of  4,638.    Elapsed: 1:41:29.
+31505.1s 499 Batch 3,760  of  4,638.    Elapsed: 1:42:34.
+31570.6s 500 Batch 3,800  of  4,638.    Elapsed: 1:43:40.
+31635.9s 501 Batch 3,840  of  4,638.    Elapsed: 1:44:45.
+31701.5s 502 Batch 3,880  of  4,638.    Elapsed: 1:45:51.
+31767.0s 503 Batch 3,920  of  4,638.    Elapsed: 1:46:56.
+31832.5s 504 Batch 3,960  of  4,638.    Elapsed: 1:48:02.
+31898.1s 505 Batch 4,000  of  4,638.    Elapsed: 1:49:07.
+31963.6s 506 Batch 4,040  of  4,638.    Elapsed: 1:50:13.
+32029.0s 507 Batch 4,080  of  4,638.    Elapsed: 1:51:18.
+32094.4s 508 Batch 4,120  of  4,638.    Elapsed: 1:52:24.
+32159.9s 509 Batch 4,160  of  4,638.    Elapsed: 1:53:29.
+32225.4s 510 Batch 4,200  of  4,638.    Elapsed: 1:54:35.
+32291.0s 511 Batch 4,240  of  4,638.    Elapsed: 1:55:40.
+32356.5s 512 Batch 4,280  of  4,638.    Elapsed: 1:56:46.
+32422.0s 513 Batch 4,320  of  4,638.    Elapsed: 1:57:51.
+32487.4s 514 Batch 4,360  of  4,638.    Elapsed: 1:58:57.
+32552.9s 515 Batch 4,400  of  4,638.    Elapsed: 2:00:02.
+32618.4s 516 Batch 4,440  of  4,638.    Elapsed: 2:01:08.
+32683.8s 517 Batch 4,480  of  4,638.    Elapsed: 2:02:13.
+32749.4s 518 Batch 4,520  of  4,638.    Elapsed: 2:03:19.
+32814.9s 519 Batch 4,560  of  4,638.    Elapsed: 2:04:24.
+32880.4s 520 Batch 4,600  of  4,638.    Elapsed: 2:05:30.
+32942.0s 521 
+32942.0s 522 Average training loss: 0.1258
+32942.0s 523 Training epoch took: 2:06:31
+32942.0s 524 
+32942.0s 525 Running Validation...
+33734.4s 526 Accuracy: 0.85085916442048514785057
+33734.4s 527 Validation Loss: 0.5353
+33734.4s 528 Validation took: 0:13:12
+33734.4s 529 
+33734.4s 530 Training complete!
+33734.4s 531 Total training took 9:18:22 (h:mm:ss)
+33734.4s 532 Training Loss  Valid. Loss  Valid. Accur. Training Time Validation Time
+33734.4s 533 epoch
+33734.4s 534 1               0.38         0.34           0.85       2:06:10         0:13:10
+33734.4s 535 2               0.27         0.35           0.85       2:06:27         0:13:09
+33734.4s 536 3               0.19         0.43           0.85       2:06:31         0:13:12
+33734.4s 537 4               0.13         0.54           0.85       2:06:31         0:13:12
+33734.7s 538 There are 2 GPU(s) available.
+33734.7s 539 We will use the GPU: Tesla T4
+34133.1s 540 Traceback (most recent call last):
+34133.1s 541 File "<string>", line 1, in <module>
+34133.1s 542 File "/usr/local/lib/python3.11/dist-packages/papermill/execute.py", line 131, in execute_notebook
+34133.1s 543 raise_for_execution_errors(nb, output_path)
+34133.1s 544 File "/usr/local/lib/python3.11/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+34133.1s 545 raise error
+34133.1s 546 papermill.exceptions.PapermillExecutionError:
+34133.1s 547 ---------------------------------------------------------------------------
+34133.1s 548 Exception encountered at "In [10]":
+34133.1s 549 ---------------------------------------------------------------------------
+34133.1s 550 IndexError                                Traceback (most recent call last)
+34133.1s 551 /tmp/ipykernel_19/4043301971.py in <cell line: 0>()
+34133.1s 552 ----> 1 predictions = bert_testing(data[2], model)
+34133.1s 553 2
+34133.1s 554 3 df_predictions = pd.DataFrame({'ID': df_test['ID'], 'Label': predictions})
+34133.1s 555 4
+34133.1s 556 5 print(df_predictions.head())
+34133.1s 557 
+34133.1s 558 /tmp/ipykernel_19/4211161893.py in bert_testing(test_dataloader, model)
+34133.1s 559 228         predictions = []
+34133.1s 560 229
+34133.1s 561 --> 230         for batch in test_dataloader:
+34133.1s 562 231                 batch = tuple(t.to(device) for t in batch)
+34133.1s 563 232
+34133.1s 564 
+34133.1s 565 /usr/local/lib/python3.11/dist-packages/torch/utils/data/dataloader.py in __next__(self)
+34133.1s 566 706                 # TODO(https://github.com/pytorch/pytorch/issues/76750)
+34133.1s 567 707                 self._reset()  # type: ignore[call-arg]
+34133.1s 568 --> 708             data = self._next_data()
+34133.1s 569 709             self._num_yielded += 1
+34133.1s 570 710             if (
+34133.1s 571 
+34133.1s 572 /usr/local/lib/python3.11/dist-packages/torch/utils/data/dataloader.py in _next_data(self)
+34133.1s 573 762     def _next_data(self):
+34133.1s 574 763         index = self._next_index()  # may raise StopIteration
+34133.1s 575 --> 764         data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+34133.1s 576 765         if self._pin_memory:
+34133.1s 577 766             data = _utils.pin_memory.pin_memory(data, self._pin_memory_device)
+34133.1s 578 
+34133.1s 579 /usr/local/lib/python3.11/dist-packages/torch/utils/data/_utils/fetch.py in fetch(self, possibly_batched_index)
+34133.1s 580 50                 data = self.dataset.__getitems__(possibly_batched_index)
+34133.1s 581 51             else:
+34133.1s 582 ---> 52                 data = [self.dataset[idx] for idx in possibly_batched_index]
+34133.1s 583 53         else:
+34133.1s 584 54             data = self.dataset[possibly_batched_index]
+34133.1s 585 
+34133.1s 586 /usr/local/lib/python3.11/dist-packages/torch/utils/data/_utils/fetch.py in <listcomp>(.0)
+34133.1s 587 50                 data = self.dataset.__getitems__(possibly_batched_index)
+34133.1s 588 51             else:
+34133.1s 589 ---> 52                 data = [self.dataset[idx] for idx in possibly_batched_index]
+34133.1s 590 53         else:
+34133.1s 591 54             data = self.dataset[possibly_batched_index]
+34133.1s 592 
+34133.1s 593 /usr/local/lib/python3.11/dist-packages/torch/utils/data/dataset.py in __getitem__(self, index)
+34133.1s 594 209
+34133.1s 595 210     def __getitem__(self, index):
+34133.1s 596 --> 211         return tuple(tensor[index] for tensor in self.tensors)
+34133.1s 597 212
+34133.1s 598 213     def __len__(self):
+34133.1s 599 
+34133.1s 600 /usr/local/lib/python3.11/dist-packages/torch/utils/data/dataset.py in <genexpr>(.0)
+34133.1s 601 209
+34133.1s 602 210     def __getitem__(self, index):
+34133.1s 603 --> 211         return tuple(tensor[index] for tensor in self.tensors)
+34133.1s 604 212
+34133.1s 605 213     def __len__(self):
+34133.1s 606 
+34133.1s 607 IndexError: index 21199 is out of bounds for dimension 0 with size 21199
+34133.1s 608 
+34135.0s 609 /usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["remove_papermill_header.RemovePapermillHeader"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+34135.0s 610 warn(
+34135.1s 611 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+34135.4s 612 [NbConvertApp] Writing 185874 bytes to __notebook__.ipynb
+34136.7s 613 /usr/local/lib/python3.11/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=["nbconvert.preprocessors.ExtractOutputPreprocessor"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.
+34136.7s 614 warn(
+34136.7s 615 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+34137.5s 616 [NbConvertApp] Support files will be in __results___files/
+34137.5s 617 [NbConvertApp] Making directory __results___files
+34137.5s 618 [NbConvertApp] Writing 418548 bytes to __results__.html
